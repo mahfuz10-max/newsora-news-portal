@@ -1,5 +1,0 @@
-/admin  /admin.html  200
-/admin/ /admin.html  200
-/news/* /index.html 200
-/lesson/* /index.html 200
-/info/* /index.html 200
