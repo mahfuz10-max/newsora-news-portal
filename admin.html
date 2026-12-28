@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>সম্পাদনা • Newsora</title><link rel="icon" href="/assets/favicon.png">
+<link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/editor.css">
+<script defer src="/config.js"></script><script defer src="/db.js"></script><script defer src="/catalog.js"></script><script defer src="/admin.js"></script></head>
+<body>
+<header><div class="header wrap"><a class="brand" href="/"><img src="/assets/favicon.png" alt=""><img src="/assets/wordmark.png" alt="NEWSORA"></a><a href="/" class="more" target="_blank" rel="noopener">মূল সাইট দেখুন</a></div></header>
+<main class="wrap">
+<form id="login">
+<h2>অ্যাডমিন লগইন</h2><p>শুধু অনুমোদিত সম্পাদকের জন্য</p>
+<label>ইমেইল<input type="email" id="email" autocomplete="username" required></label>
+<label>পাসওয়ার্ড<input id="secret" type="password" autocomplete="current-password" required></label>
+<button class="primary" id="enter">প্রবেশ করুন</button>
+<p id="status" role="status"></p></form>
+<section id="desk" hidden>
+<div class="sectionhead"><h2>পোস্ট ব্যবস্থাপনা</h2><div class="commands"><button id="new" class="primary">+ নতুন পোস্ট</button><button id="logout">লগআউট</button></div></div>
+<div id="stats"></div>
+<div id="recover" hidden><span id="recoverTitle"></span><button class="primary" id="resume">ফিরিয়ে আনুন</button><button id="discard">বাদ দিন</button></div>
+<div class="cols">
+<form id="edit">
+<div class="edHead"><h3 id="label">নতুন পোস্ট</h3><button id="seePreview" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 12q10-16 20 0-10 16-20 0z"/><circle cx="12" cy="12" r="3"/></svg>প্রিভিউ</button></div><small id="autosaved" role="status"></small>
+<div class="split">
+<label>কনটেন্ট<select name="kind"><option value="news">সংবাদ</option><option value="job">চাকরির বিজ্ঞপ্তি</option><option value="guide">আবেদন গাইড</option><option value="study">পাঠ ও কুইজ</option><option value="video">রিল / ভিডিও</option></select></label>
+<label>বিভাগ<select name="category"></select></label></div>
+<label>শিরোনাম<input name="title" maxlength="180" required></label>
+<label>লিংকের নাম (ইংরেজিতে)<input name="slug" maxlength="100" pattern="[a-z0-9][a-z0-9\-]{0,99}" placeholder="খালি রাখলে স্বয়ংক্রিয়ভাবে তৈরি হবে"></label>
+<label id="byline">প্রতিবেদকের নাম<input name="author" maxlength="90" placeholder="নিউজোরা ডেস্ক"></label>
+<div id="newsFlags"><label class="check"><input name="picked" type="checkbox">সম্পাদকের পছন্দ</label>
+<label class="check"><input name="breaking" type="checkbox">ব্রেকিং নিউজ</label>
+<label id="duration" hidden>কতক্ষণ দেখাবেন<select name="hours"><option value="keep" hidden>বর্তমান মেয়াদ রাখুন</option><option value="1">১ ঘণ্টা</option><option selected value="3">৩ ঘণ্টা</option><option value="6">৬ ঘণ্টা</option><option value="12">১২ ঘণ্টা</option><option value="24">২৪ ঘণ্টা</option></select></label></div>
+<label id="facebookField">ফেসবুক পোস্ট বা রিলের লিংক<input type="url" name="facebook" placeholder="https://www.facebook.com/…"></label>
+<label id="excerptField">সংক্ষিপ্ত পরিচিতি<textarea name="excerpt" rows="2" maxlength="500"></textarea></label>
+<label id="bodyField">বিস্তারিত লেখা<textarea name="body" rows="8" maxlength="30000" placeholder="এখানে লিখুন বা ফেসবুক পোস্টের লেখা পেস্ট করুন। নতুন অনুচ্ছেদের জন্য এন্টার চাপুন।"></textarea></label>
+<div id="coverField"><label>প্রচ্ছদ ছবি<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label>
+<div class="commands"><img id="photo" hidden alt="প্রচ্ছদ"><button type="button" id="clearPhoto" hidden>ছবি বাদ দিন</button></div>
+<details><summary>ছবির বিবরণ ও সূত্র</summary><label>ক্যাপশন<input name="caption" maxlength="240"></label><label>ছবির সূত্রের লিংক<input name="credit" type="url"></label></details><label class="check"><input name="featured" type="checkbox">প্রধান খবরের স্লাইডারে দেখান</label></div>
+<div id="jobFields" hidden>
+<label>প্রতিষ্ঠান<input name="organization" maxlength="160"></label>
+<label>যোগ্যতা<textarea name="eligibility" rows="3" maxlength="1500"></textarea></label>
+<label>আবেদন পোর্টাল<input name="apply" type="url"></label>
+<div class="split"><label>আবেদন শুরু (ঢাকা)<input type="datetime-local" name="start"></label><label>আবেদন শেষ (ঢাকা)<input type="datetime-local" name="end"></label></div>
+<label class="check"><input name="closed" type="checkbox">আবেদন বন্ধ</label>
+</div>
+<div id="studyFields" hidden><label>পাঠের বাড়তি তথ্য<textarea name="examNotes" rows="9" maxlength="10000" placeholder="প্রথম লাইনে উপশিরোনাম, পরের লাইনে অনুচ্ছেদ"></textarea></label><h3>অনুশীলন ও দৈনিক কুইজ</h3>
+<p>কুইজে রাখতে অন্তত দুটি আলাদা প্রশ্ন দিন। পাঠের সঙ্গে সেগুলো যুক্ত থাকবে।</p>
+<div id="questions"></div><button type="button" id="addQ" class="primary">+ প্রশ্ন যোগ করুন</button></div>
+<label>সূত্রের নাম<input name="source" maxlength="100"></label>
+<label>মূল সূত্র বা বিজ্ঞপ্তির পিডিএফ<input name="url" type="url" placeholder="https://"></label>
+<details><summary>ট্যাগ ও সার্চের তথ্য</summary>
+<label>ট্যাগ<input name="tags" maxlength="450"></label>
+<label>সার্চের শিরোনাম<input name="seo" maxlength="140"></label>
+<label>সার্চের বিবরণ<textarea name="description" maxlength="320" rows="3"></textarea></label></details>
+<label>প্রকাশের সময় (ঢাকা)<input type="datetime-local" name="publish_at"></label>
+<p>এখনই প্রকাশ করতে খালি রাখুন। ভবিষ্যতের সময় দিলে পোস্টটি তখন দেখা যাবে।</p>
+<div class="toolrow">
+<button id="saveDraft" value="draft" formnovalidate>খসড়া রাখুন</button>
+<button class="publish" id="publish" value="published">প্রকাশ করুন</button>
+<button id="archive" formnovalidate hidden value="archived">সরিয়ে রাখুন</button>
+<button type="button" id="restore" hidden>খসড়ায় ফেরান</button><button id="delete" type="button" hidden>মুছুন</button></div>
+<p id="msg" role="status"></p></form>
+<aside><h3>সব পোস্ট</h3><input type="search" id="lookup" placeholder="শিরোনাম বা বিভাগ খুঁজুন" aria-label="পোস্ট খুঁজুন">
+<select id="filter" aria-label="অবস্থা"><option value="">সব অবস্থা</option><option value="today">আজ প্রকাশিত</option><option value="trash">ট্র্যাশ</option><option value="published">প্রকাশিত</option><option value="scheduled">নির্ধারিত</option><option value="draft">খসড়া</option><option value="archived">সরানো</option></select>
+<div id="rows"></div></aside></div></section>
+</main><dialog id="previewBox" aria-label="লেখার প্রিভিউ"><div class="dialogbar"><button id="readView" aria-pressed="true">লেখা</button><button id="seoView" aria-pressed="false">সার্চ ও শেয়ার</button><button id="endPreview" aria-label="বন্ধ করুন">×</button></div><div id="pvBody"></div></dialog></body></html>

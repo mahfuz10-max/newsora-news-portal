@@ -1,0 +1,369 @@
+<!DOCTYPE html><html lang="bn"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newsora | খবর, চাকরি ও সাধারণ জ্ঞান</title>
+<meta name="description" content="নিউজোরায় পড়ুন বাংলাদেশ ও বিশ্বের খবর, চাকরির বিজ্ঞপ্তি, আবেদনের নিয়ম ও সাধারণ জ্ঞান। দেখুন নিউজোরার ফেসবুক রিলস।">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
+<link rel="preload" as="image" fetchpriority="high" href="/assets/front/0b764823-157d-4239-9d8b-ac067f9ce072.webp">
+<link rel="preload" as="font" href="/assets/200.woff2" type="font/woff2" crossorigin="">
+<link rel="preconnect" href="https://pgjweabndlknbqivnsme.supabase.co" crossorigin="">
+
+
+<style>
+@font-face{font-family:Hind;src:url(/assets/80.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Hind;src:url(/assets/100.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Hind;src:url(/assets/180.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Hind;src:url(/assets/200.woff2) format('woff2');font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--red:#ff3445;--solid:#eb1e33;--bg:#0c0d10;--panel:#16171c;--line:#2b2c32;--dim:#aeb0ba;--gap:clamp(20px,2.6vw,42px)}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;background:var(--bg);color:#fafafb;font:400 1rem/1.5 Hind,Arial,sans-serif}
+.wrap{width:min(91%,1320px);margin:auto}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer;transition:color .2s,background .2s,border-color .2s}
+button{padding:0;border:0;background:none}
+a,button,i,.actions,.brand,.header,nav,.sidehead,.sectionhead,h2,.filters,.meta,.ticker,.ticker b,.footmain,.dialogbar,.toolrow,.controls,.dots,.tagline{display:flex;align-items:center}
+i{font-style:normal;flex-shrink:0;justify-content:center}
+svg{height:1.25em;width:1.25em;flex-shrink:0}
+a:hover,button:hover{color:var(--red)}
+button:disabled{cursor:default}
+:focus-visible{outline:2px solid #ff655c;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+img{display:block;object-fit:cover}
+header{position:sticky;top:0;background:rgba(12,13,16,.98);border-bottom:1px solid var(--line);z-index:8}
+.header{height:78px;justify-content:space-between;gap:20px}
+.brand{gap:8px}
+.brand img:first-child{width:42px;height:42px}
+.brand img+img{width:145px;height:auto}
+nav{gap:clamp(18px,2.25vw,38px);height:100%;font-size:1.08rem;font-weight:500;white-space:nowrap}
+nav a{height:100%;position:relative;gap:6px;color:#dedee2}
+nav a.active,nav a:hover{color:var(--red)}
+nav a.active:after{content:'';position:absolute;bottom:-1px;background:var(--red);height:3px;border-radius:3px;width:100%}
+nav svg{width:17px}
+.actions{gap:12px}
+.icon{font-size:1.1rem;justify-content:center;width:36px;height:38px;position:relative}
+#saved.has:after{content:'';position:absolute;background:var(--red);top:5px;right:5px;border:2px solid var(--bg);border-radius:50%;width:7px;height:7px}
+.divider{height:24px;width:1px;background:#36363b;margin:0 8px 0 2px}
+.follow,.primary{gap:9px;background:var(--solid);color:white;padding:9px 17px;border-radius:8px;font-weight:600;justify-content:center;line-height:1.4}
+.follow:hover,.primary:hover{background:#ff3445;color:white}
+#menu{display:none}
+.ribbon{background:#15161a;border-bottom:1px solid #232429}
+.ticker{height:47px;gap:18px}
+.ticker b{gap:9px;white-space:nowrap;color:var(--red);font-size:1.05rem;padding-right:18px;border-right:1px solid #393a40}
+.ticker b svg{width:22px;height:22px}
+#tape{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,#000 95%,transparent)}
+#tape>div{display:flex;align-items:center;white-space:nowrap;width:max-content;animation:roll 92s linear infinite}
+#tape a{font-size:.99rem;color:#e3e3e6;display:flex;font-weight:500}
+#tape a:hover{color:white;text-decoration:underline}
+#tape a:after{content:'';height:5px;width:5px;background:var(--red);border-radius:50%;margin:0 24px}
+#tape.paused>div,#tape:hover>div,#tape:focus-within>div{animation-play-state:paused}
+@keyframes roll{to{transform:translateX(-50%)}}
+#pause{color:#babac3;font-size:.85rem;width:24px}
+main.wrap{padding:30px 0 65px}
+section+section{margin-top:44px}
+.top{display:grid;grid-template-columns:1.97fr 1fr;gap:var(--gap)}
+#lead{position:relative;overflow:hidden;border-radius:16px;min-width:0;min-height:clamp(448px,36.5vw,535px);background:var(--panel);isolation:isolate;touch-action:pan-y}
+.hero{position:absolute;inset:0;align-items:flex-start;flex-direction:column;justify-content:flex-end;padding:clamp(24px,2.5vw,40px);padding-bottom:78px;gap:14px;color:white;animation:appear .4s ease}
+@keyframes appear{from{opacity:.55}to{opacity:1}}
+.hero:hover{color:white}
+.hero:after,.hero>img.cover{position:absolute;height:100%;width:100%;inset:0;z-index:-1}
+.hero:after{content:'';background:linear-gradient(180deg,#0000000a 0%,transparent 27%,rgba(4,5,9,.17) 43%,rgba(5,6,9,.84) 76%,#05060afc 100%)}
+.cover,.thumb img,.visual img,.reel img{transition:transform .55s}
+.hero:hover .cover,.mini:hover img,.visual:hover img,.reel:hover img{transform:scale(1.035)}
+.hero .stamp{position:absolute;top:22px;right:24px;width:69px;filter:drop-shadow(0 1px 5px #0007);opacity:.91}
+.hero h1{font-size:clamp(2.25rem,3.02vw,2.8rem);line-height:1.23;max-width:94%;text-wrap:balance;text-shadow:0 2px 12px #0005}
+.tag{font-size:.9rem;font-weight:600;background:var(--solid);color:white;padding:4px 12px 3px;border-radius:5px}
+.meta{gap:7px;color:var(--dim);font-size:.9rem}
+.meta svg{width:16px;height:16px}
+.meta em,.tagline em{display:inline-block;width:3px;height:3px;background:currentColor;opacity:.65;border-radius:50%;margin:0 4px}
+.hero .meta{color:#e1e1e4;font-size:.95rem}
+.controls{position:absolute;inset:auto clamp(24px,2.5vw,40px) 22px;gap:10px;pointer-events:none}
+.controls button{pointer-events:auto}
+.controls .icon,.expand,.toolrow button,.quiz-actions button{justify-content:center;border-radius:50%;border:1px solid #ffffff55;background:#ffffff0c;color:#fff}
+.controls .icon{width:36px;height:36px}
+.controls .icon:hover,.expand:hover,.toolrow button:hover,.quiz-actions button:hover{background:#303138;border-color:#999}
+.dots{margin-right:auto;gap:7px}
+.dots button{height:28px}
+.dots button:after{content:'';width:8px;height:8px;border-radius:12px;background:#ffffff68;transition:.2s}
+.dots .on:after{background:var(--red);width:28px}
+aside{display:flex;flex-direction:column;min-width:0}
+.sidehead,.sectionhead,.footmain{justify-content:space-between}
+h2{font-size:1.72rem;line-height:1.35;gap:11px;white-space:nowrap}
+.sidehead{padding:2px 0 14px;border-bottom:1px solid #37383f}
+.sidehead h2{font-size:1.5rem}
+.sidehead i,.more:hover,.topic,.toolrow .marked{color:var(--red)}
+.sidehead h2 svg{width:26px;height:26px;stroke-width:2.4}
+.more{gap:4px;font-size:.97rem;color:#cccdd4;font-weight:500}
+.more i{color:inherit}
+.more svg{width:16px}
+#trends{display:grid;grid-template-rows:repeat(4,1fr);flex:1}
+.mini{width:100%;gap:16px;text-align:left;padding:14px 0;border-bottom:1px solid var(--line)}
+.mini:last-child{border:0}
+#trends .mini:last-child{padding-bottom:0}
+.thumb{display:block;flex:none;width:30%;aspect-ratio:1.44/1;border-radius:9px;overflow:hidden;background:var(--panel)}
+.thumb img,.visual img,.reel img{height:100%;width:100%}
+.copy{display:flex;flex-direction:column;gap:5px}
+.tagline{font-size:.91rem;font-weight:500;gap:5px;color:var(--dim)}
+.topic{color:#ff4a55;font-weight:600}
+.mini strong{font-size:clamp(1.07rem,1.37vw,1.28rem);line-height:1.36;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sectionhead{margin-bottom:20px;gap:16px}
+.sectionhead h2:before{content:'';display:block;width:5px;height:25px;background:var(--red);border-radius:1px}
+.filters{gap:8px}
+.filters button{color:#c9c9d1;background:#14151a;border:1px solid #2b2d33;border-radius:30px;padding:5px 17px;font-weight:500;font-size:.96rem;white-space:nowrap}
+.filters button:hover{border-color:#777}
+.filters .on{background:var(--solid);border-color:var(--solid);color:white}
+.cards,.learn,#guideGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(16px,1.6vw,26px)}
+.card{position:relative}
+.visual{display:block;overflow:hidden;border-radius:12px;aspect-ratio:1.63;background:var(--panel);margin-bottom:14px}
+.save{background:#101114ab;backdrop-filter:blur(10px);color:#fff;position:absolute;top:12px;right:12px;width:33px;height:33px;border:1px solid #fff3;border-radius:50%;font-size:.9rem}
+.marked svg{fill:currentColor}
+.card h3{font-size:1.25rem;line-height:1.42;margin-top:6px;font-weight:600}
+.card .meta{margin-top:6px}
+.expand,.toolrow button,.quiz-actions button{height:auto;border-radius:8px;gap:8px;border-color:#393940;padding:8px 16px}
+.expand{margin:24px auto 0}
+[hidden]{display:none!important}
+#jobs,#guides,#video,#knowledge{padding-top:32px;border-top:1px solid var(--line)}
+#jobsGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#jobsGrid .visual{aspect-ratio:2}
+#guideGrid,.learn{grid-template-columns:1fr 1fr}
+#guideGrid .mini{border:none;padding:0}
+#quiz{display:flex;flex-direction:column;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+#quiz h3{font-size:1.4rem;margin:14px 0}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.options button{background:#212229;border:1px solid #37373d;border-radius:6px;padding:10px 14px}
+.options button:hover{border-color:var(--red)}
+.options .correct{background:#144734;color:#afffde;border-color:#45bc9a}
+.options .wrong{background:#64212c;color:#ffe9ec;border-color:var(--red)}
+.quiz-actions{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px}
+.quiz-actions a{color:var(--red);display:inline}
+#reading{padding:0 12px}
+#reading .mini:first-child{padding-top:0}
+#reels{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.reel{position:relative;overflow:hidden;aspect-ratio:9/16;border-radius:14px;background:var(--panel)}
+.reel i{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);color:white;background:#0008;backdrop-filter:blur(5px);padding:14px;border-radius:50%;border:1px solid #fff7}
+.reel:hover i{background:var(--solid)}
+footer{background:var(--panel);color:#cecfd9}
+.footmain{gap:20px;padding:24px 0;flex-wrap:wrap}
+.footmain+.footmain{border-top:1px solid var(--line);font-size:.96rem}
+.footmain a{gap:8px}
+dialog{max-height:89dvh;width:min(94%,700px);background:#16171b;border:1px solid #373941;border-radius:16px;color:white;padding:0;overscroll-behavior:contain}
+dialog::backdrop{background:#000b;backdrop-filter:blur(6px)}
+body:has(dialog[open]){overflow:hidden}
+.dialogbar{background:#16171b;position:sticky;top:0;z-index:1;padding:12px 22px;gap:10px;border-bottom:1px solid var(--line);font-size:1.25rem}
+#close{margin-left:auto}
+#content{padding:22px 26px 28px}
+#content .mini{cursor:pointer}
+#content .thumb{max-width:125px}
+#content input{font:inherit;font-size:1.1rem;width:100%;border:1px solid #444650;border-radius:9px;padding:12px 16px;background:#101114;color:white}
+#content h1{line-height:1.28;margin-bottom:14px;font-size:1.9rem}
+#content p{font-size:1.13rem;line-height:1.75;color:#e2e3e7;margin:14px 0}
+.detail{width:100%;max-height:340px;border-radius:10px;margin:18px 0 8px}
+#content .caption{font-size:.9rem;color:var(--dim);display:inline}
+.toolrow{gap:10px;flex-wrap:wrap;margin-top:20px}
+.toolrow button{font-size:.95rem}
+.tools{margin-top:20px;padding-top:17px;border-top:1px solid #38393d;display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.tools .link{color:#ff6572;text-decoration:underline;text-underline-offset:4px}
+#toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);border-radius:10px;color:#111;background:white;z-index:20;box-shadow:0 6px 36px #0006}
+#toast:not(:empty){padding:10px 18px}
+@media(max-width:1180px){.wrap{width:93%}.brand img+img{width:125px}.brand img:first-child{width:36px;height:36px}nav{gap:17px;font-size:1rem}.actions{gap:5px}.top{grid-template-columns:1.72fr 1fr}.mini{gap:12px}.follow{padding:9px 13px}.hero h1{max-width:100%}}
+@media(max-width:1020px){#menu{display:flex}nav{display:none;position:absolute;width:100%;left:0;top:100%;height:auto;background:var(--panel);padding:12px 4%;box-shadow:0 10px 22px #0006}nav.open{display:grid;gap:0}nav a{padding:12px 0;border-bottom:1px solid var(--line)}nav a.active:after{display:none}.header{height:64px}.top{grid-template-columns:1.45fr 1fr}.hero h1{font-size:2rem}.hero{padding:22px 22px 72px}#lead{min-height:420px}.mini strong{font-size:1.04rem}.tagline{font-size:.83rem}.thumb{aspect-ratio:1.1}.mini{padding:10px 0}.sectionhead h2{font-size:1.5rem}.filters button{padding:5px 12px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.learn{grid-template-columns:1fr}.learn .thumb,#guideGrid .thumb{aspect-ratio:1.5}#reels{gap:12px}.options button{justify-content:center}}
+@media(max-width:800px){.top{grid-template-columns:1fr;gap:26px}#lead{min-height:auto;aspect-ratio:1.58}.thumb{aspect-ratio:1.57;width:31%;max-width:153px}.mini{gap:16px;padding:14px 0}.mini strong{font-size:1.16rem}.tagline{font-size:.91rem}.sidehead{padding-bottom:11px}.hero h1{font-size:2.15rem}.sectionhead{flex-wrap:wrap;gap:12px}#guideGrid,#jobsGrid{grid-template-columns:1fr;gap:24px}#jobsGrid .visual{aspect-ratio:2.08}.filters,#reels{overflow-x:auto;scrollbar-width:none}.filters{padding-bottom:3px;max-width:100%}#reels{display:flex;scroll-snap-type:x mandatory}.reel{flex:none;width:36%;scroll-snap-align:start}.footmain{justify-content:flex-start}.footmain+.footmain{justify-content:space-between}.footmain .brand{width:100%}section+section{margin-top:32px}#reading{padding:0}}
+@media(max-width:560px){html{scroll-padding-top:78px}.wrap{width:92%}.header{gap:5px;height:61px}.brand{gap:5px}.brand img:first-child{width:30px;height:30px}.brand img+img{width:99px}.actions{gap:3px}.actions .icon{width:32px;font-size:1rem}.follow{border-radius:50%;padding:6px;margin:0 3px}.follow span,.divider{display:none}.ticker{gap:10px;height:42px}.ticker b{gap:6px;border-right:1px solid #444;padding-right:10px;font-size:.96rem}.ticker b svg{width:18px}#tape a{font-size:.91rem}main.wrap{padding:16px 0 40px}#lead{aspect-ratio:1.04;min-height:335px;border-radius:12px}.hero{padding:17px 18px 65px;gap:10px}.hero .stamp{top:15px;right:16px;width:53px}.hero .cover{object-position:38% center}.hero .cover.parliament{object-position:12% center}.hero:after{background:linear-gradient(transparent 21%,#05060a45 40%,#05060ad9 77%,#05060afa)}.hero h1{font-size:clamp(1.48rem,6.5vw,1.9rem);line-height:1.3;text-wrap:pretty}.hero .meta{font-size:.86rem}.tag{font-size:.81rem;padding:3px 10px}.controls{inset:auto 18px 15px;gap:8px}.controls .icon{width:32px;height:32px}.mini{gap:12px;padding:12px 0}.mini strong{font-size:1.065rem}.tagline{font-size:.84rem}.thumb{aspect-ratio:1.3}.sidehead h2,.sectionhead h2{font-size:1.36rem}.sidehead h2 svg{width:22px}.cards{grid-template-columns:1fr;gap:24px}.visual{aspect-ratio:1.8;margin-bottom:10px}.card h3{margin-top:3px}.sectionhead{margin-bottom:14px}.filters{gap:6px}.filters button{font-size:.91rem;padding:5px 14px}.reel{width:47%}#quiz{padding:17px}.quiz-actions{font-size:.9rem}.quiz-actions button{padding:8px;flex-shrink:0}#content{padding:18px}.dialogbar{padding:8px 14px}#content h1{font-size:1.5rem}#content p{font-size:1.05rem}#content .mini .tagline{font-size:.8rem}.footmain{gap:14px}#toast{width:max-content;max-width:88%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}#tape{overflow-x:auto;scrollbar-width:none}#pause{display:none}}
+#home{scroll-margin-top:75px}
+#reading .thumb{width:26%;max-width:142px}
+#reading .mini{padding:12px 0}
+#reading .mini:first-child{padding-top:0}
+#reading .mini:last-child{padding-bottom:0}
+#quiz .quiz-actions{min-height:55px}
+.options button:enabled:hover{background:#312631}
+.options button:disabled.correct:hover{border-color:#45bc9a}
+@media(min-width:801px) and (max-width:1100px){.hero .cover.parliament{object-position:11% center}.top{grid-template-columns:1.52fr 1fr}.mini strong{-webkit-line-clamp:3}}
+@media(max-width:560px){.mini strong{-webkit-line-clamp:3}.hero h1{font-size:clamp(1.4rem,6.3vw,1.88rem)}.hero .cover.parliament{object-position:14% center}}
+
+/* Keep the menu hit area stable during pointer and keyboard navigation. */
+#menu svg{pointer-events:none;flex:none}
+#menu[aria-expanded="false"] svg:last-child,#menu[aria-expanded="true"] svg:first-child{display:none}
+#menu[aria-expanded="true"]{color:var(--red);background:#ffffff0d;border-radius:9px}
+#tape.offscreen>div{animation-play-state:paused}
+button,nav a,.actions a{touch-action:manipulation}
+@media(max-width:1020px){
+ .actions #menu{width:44px;height:44px;flex-shrink:0}
+ #menu svg{width:23px;height:23px}
+ nav.open{max-height:calc(100vh - 65px);max-height:calc(100dvh - 65px);overflow-y:auto;overscroll-behavior:contain}
+ nav.open a{height:auto;min-height:48px}
+ .save,.reel i{backdrop-filter:none}
+}
+@media(max-width:350px){
+ .actions{gap:1px}
+ .brand img+img{width:87px}
+}
+@media(hover:none){
+ .mini:hover img,.visual:hover img,.hero:hover .cover,.reel:hover img{transform:none}
+}
+#filters,#subjects{overflow:auto;scrollbar-width:none}
+.card h3,.mini strong,.hero h1,#content{overflow-wrap:anywhere}
+.hero h1{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.empty-cover{display:grid;place-items:center;min-height:330px}
+#lessons{margin-top:38px}
+#lessonList{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+.lesson{display:grid;grid-template-columns:1fr auto;gap:5px;text-align:left;padding:16px 6px;width:100%;border-bottom:1px solid var(--line)}
+.lesson small,#quiz small,.nextday{font-size:.92rem;color:var(--dim)}
+.lesson strong{font-weight:600;font-size:1.1rem;line-height:1.45}
+.lesson svg{grid-area:1/2/3/3;color:var(--red);align-self:center}
+#reading h3{font-size:1.35rem}
+#reading .lesson:last-child{border:none}
+#quiz h3{margin:8px 0 14px;outline:none}
+#quiz progress{accent-color:var(--red);height:6px;width:100%;margin:12px 0}
+.qtop{display:flex;justify-content:space-between}
+#nextQ{flex:none}
+.quiz-actions{font-size:.98rem;color:#c7c8d0}
+.quiz-actions .explain{display:inline;color:var(--red);background:none;padding:0;border:0}
+.good,#content .good{color:#78e4ae}
+.bad,#content .bad{color:#ff7984}
+#quiz .nextday{margin-top:20px}
+.review,.exercise{padding:16px 0;border-bottom:1px solid var(--line)}
+.exercise summary{cursor:pointer}
+.lessonBody h3{margin-top:25px;color:var(--red)}
+.lessonBody .tools a{color:#f89ba2}
+@media(max-width:800px){#lessonList{grid-template-columns:1fr}.lesson strong{font-size:1rem}}
+#tape small{color:#b4b7c2;margin-left:11px;font-size:.8rem}
+#tape>div{min-width:max-content}
+.response{width:100%}
+.reason{display:grid;gap:9px;line-height:1.65;text-align:left}
+.reason strong{color:#fff}
+.qButtons{display:flex;justify-content:space-between;gap:16px;margin:14px 0 0}
+#practiceWrap{border-top:1px solid #37383e;margin-top:14px;padding-top:12px}
+#practiceWrap summary{cursor:pointer;color:#f8e1af}
+#practice{margin-top:16px}
+#practice p{margin:10px 0}
+.practice-options{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.practice-options button{white-space:normal;padding:8px;text-align:left}
+#followReason{margin-top:10px}
+.practice-options .correct{background:#144734}.practice-options .wrong{background:#64212c}
+#reading{align-self:start}
+#content .review .reason{margin-top:10px;color:#d4d4db}
+#quiz .options button:disabled{opacity:1}
+#oldJobs{margin-top:18px;color:var(--dim)}
+#oldJobs summary{cursor:pointer;margin:14px 0}
+#expiredGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr))}
+#jobsGrid .quiet{grid-column:1/-1}
+.outage{padding:64px 0}
+.outage button{margin-top:20px}
+#quiz{scroll-margin-top:94px}
+#quiz button,#lessonList strong,#reading strong{overflow-wrap:anywhere}
+#subjects,#filters{min-width:0}
+#subjects .on,#filters .on{flex-shrink:0}
+#reels{row-gap:20px}
+#content a{overflow-wrap:anywhere}
+@media(max-width:1100px){#lessons .sectionhead{align-items:flex-start;flex-direction:column}#subjects{width:100%}}
+@media(max-width:560px){.options button,.practice-options button{min-height:48px}.footmain+.footmain{gap:10px;font-size:.92rem}.filters{max-width:100%}}
+@media(max-width:800px){.top{grid-template-columns:minmax(0,1fr)}#lead{width:100%;max-width:100%}}
+@media(max-width:365px){#lead{aspect-ratio:auto;height:335px}.hero{padding-inline:15px}.hero h1{font-size:1.38rem}.hero .meta{font-size:.8rem}.hero .stamp{width:44px}.mini .tagline{font-size:.8rem}.sectionhead{gap:8px}}
+.share-fb{gap:8px;padding:8px 16px;border-radius:8px;color:#fff;background:#30333c;font-size:.95rem}
+#jobsGrid .visual img{width:100%;height:100%}
+@media(min-width:801px){#reels .reel:nth-child(n+6){margin-top:6px}}
+
+
+.hero{animation:none}
+.hero:after{pointer-events:none}
+img[data-photo]:not([src]){visibility:hidden}
+#lead{background:linear-gradient(145deg,#402932,#211b22)}
+#feedStatus{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 14px}
+#feedStatus .primary{padding:5px 14px}
+#trends .mini{min-width:0}
+#trends .copy{min-width:0}
+img[data-photo="51642b54-48c8-4615-a6aa-7c9f109a33b2.webp"]{background:url(data:image/webp;base64,UklGRugFAABXRUJQVlA4WAoAAAAgAAAAMwAAQAAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg+gMAADARAJ0BKjQAQQA+wVCeSyekoqGs2/yo8BgJQBdmgRf5nez5nPTM2uyBr1bHYx1W4NT8lEnPKYAbniOBLQ49ZrRdxj5oL3tVMfgFBhAIF8V0aLHCI+EczWbwTL90lLF5/nTGrAfCCCv9IPCHMGXQqxqLSI2gsN64h0s3lhQuo+QijgqFhzJMFnUt2ZDyp0kIdzbAAP77Sxt+h7mIRu6kQ346l6zyVHF9z+L9bgjNY6ZePCojwirDTa+v9mtnr9wFXrAW6RSce9pPvAfLP6Ri/SDbUmgtrS82RUjp5EK/GMoJbndstLuIQxOS7lj33IECdLqvALmTqMqMR/xrPFXUxhrINF5/3Jfy9Wzd7aR1smjFQS7LbqRwNhI0Vz8Bm8eifmNbG0eT8CUyza+Fie+M8lM1/h6dM5JyYq+g6yCWv2BGcWZjpDEz80/UdKVzxIRQ7XdbvnHn7x8RYlMZSu975sYkTVlgRY/9GhgdMhAKDa+Ivznk+M5porxHiguWNZAsJ/mQCqz1vipf6GuWQ+ufArUbU2KU2pMCaY+84BRx1SJI56qe4cYi6YPYU51HJcNf/gvqzxASAMIcZpqyZ/mutkMlQWbeUm78jubL8l6DZGwuQ2e2389qsREFmR/Zw9Ij3PtiLTo8NV/PF9HAN/z+8QmLW7blKBYgOb552/2ioTj5eFfz1qNd2yDRkctZEUqSWDBeofFDaTRrBtmnFi89IV+4USYOsibGjOMEeqxqyFN33qg/pDqJeus6+JVowmuREK6d+ddJv7Q3DeXhkA4ku7Qxo4SMYe/POFpJVaClZbnm9RVkLXIB6wAr05Z+hqi5MwV8P0bhuhfwOZaPbVV1W29KbhJ5oSgiIL19XwC604yJN/nG0vQfbIwlTWzWKCmzag1x7aMLr173u5XMmRjnBinzkSMeWdu6LcA/41pigFx1oJH84qVxerdPyJtYspa3C2DQIFwbbc2JvxFxQ0ROZEOSjfFurakUXcBeiSYNo/pyEubMaDr+fb1rEb0suS70M6r+++K5t8CItt5c3D8nz4Z8myHyxVlwfM1eN6hRi5f5SNl0b903BpCse6U5J1AqnvcTAPn5DExBWcsryIU4cerwchBzWkRMR0JB/9eM+STD0jzZjQiGHBpPZ8bXsY9WRTrZS8P0EPoIms2SMmFpCj1oYvx/wLpMK8ZCV00noZU4hPzfi4qqkPmCQ1NmgSOPePZ+gfxDt++wxYkr8RIRr65Tu4vJRnfrP405t13QwHn0ET2QmZ66HBX/3Xfqj/2/sTPn3airo8DBtKlefJdmvapQn70+ndH4BkVw+B8ftf6sOy5axD/coPthJ/8xo56kVmuPXTLfw0AAAAA=) center/cover}
+img[data-photo="30dd4770-46b7-4bb1-be2c-98695629fcd8.webp"]{background:url(data:image/webp;base64,UklGRuoIAABXRUJQVlA4WAoAAAAgAAAAVgAAQAAASUNDUMgBAAAAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADZWUDgg/AYAAFAcAJ0BKlcAQQA+vUacSqcjoqGwHM1Q4BeJZgDB/8sHfd5uBLuSgUXUz9pwsIjvc3ix4H8AJ3XyW0j+O/v9PNNlD9fewj0wzPGTZEvgx8rXgMyA3woz/6Xqj+0I0B8mfIsJWGUwAS/3eAL3nDWBrkYw0Ue/zvVtyhVWmCOuX3CgHe6vGoZnqjtY29vAzZq1LfgSI9tDFfMrwQfNvZabZR7bZtBTfGQpOGyjsDZzxYZT3IXy/P1AIVuqu7u1bWYU7ucuOdZfGyr1YdM9M0yGASSz7q/bw+x4doG8/Rfq+aub8tqYc3lXu9vEIvAA/fCd3LKkH5mU/++lecBD4QCKmhceZG2VLWwB1Rv8ph715+CLcXpLEHVxXBSmFzdehrsG0iJK13Y4UjKe4OEu4HWilZKzIW1XyV0VHqIKrAQxC7nf2nsLGb3k/Z59p5W0jUDY6MtYZobcb6iuOM7l4nuTDr/dZQsfxTrbc42krmnolp/kfj0BMkK4bjfa0izHl1X2tIUuG+auN5mIs+RyHZYkRrypy1zgBtpAZn8+LhCmZbrCbAn1APgZ4QX2AVF17hU5B9TilLeVh8oIzRedv/0Km6WjRK82uuI/mO/Q3PfidJuPHgC+6JtZQWwmTs1WRfLpngp28z+NqWrOU3bH2cTirKzfwLpxPJ/hTqOWG8zgOlUwhxPG2wG2VRvmR5GpXUP8Loesdstx8L94ygt75yOuyR4X7TuUuI/qfgzlFyJi2JP5OfXdG4B/SH1fQWAQW1qTjfkuDi1Xb5e0QBJhbM0vDN6mDq1UwdfN1ZaM3/V7E3hFYQWf55TYNVw5esvyS+hGjg15ni/X+GKaMpR/3Y8A15dSIfzJfQGZ5TGXpLfFJp/DJRGy9H9rSOTbBnljjVSyqEi61y7ofHjC5WRvrXviYPDSGZBQNbDNBETRjB9XgHV/tr4XjtzNuUXRHeevRZ6HIiMtkSiUFRfFsKD0e0KNKycDB5YljWw+3khtTjIb4htTrbhzcHM6uPzLpFJ1llHwmLnfMEDssHc/I/r1DksEXHiAPY1UwpQ6sB8hIQ2g/w6GkvDqrEjmGHYmg/341J4vM2HFPoKf9ifJrHxfmKcUvKNK09ksgJHECePNJUMNlmNIUbujEhvRr7heHp3B468YLkHLNM8mUqAWQiyXWq7l82XQwFrro7X5xgdCjTFPlk7D/O0fmvJ1gWY4mjmwP6TI9T7USv/Yb1n/IN3MHBcLULVUG/Me0lpBBce+TzyF6fcEfR/dRTSmDl6jDtHPjyzI5/ck1Jdssa0rkMNAGzrk+bdIl/08XKz20P+ULNVoQclpGZSbshiW4pTbLeUSjtzwQHAm/+6BNrpQVOH5/fTLrJOsM1onPnwtUNSJqap25Cw6dkxdarht8qw+2H3GVH9Jfoq2efdD9bTyIdq0P9RBFnx5lWPswCWBK0JMkQlpUI4CXJ6WI5dx5oqyPxoyKzRlpQlCXdrQH57+gEi7fhx4t7v84tPNunaw3/20tKiFxzJbGSDqUv38Da/7Zn100SHh82+QmJ9z9HqJp/5Se+1/xgEwiURbrNkBP+EMOy8KJN6tUliw4gEYT+WfYmkWG4Jv7GqjbZNHTxDJ1pVKpjNLjaKhkPDqI/BWAR6jJom2Er9LQNEOjLtOn5nEN+INr22y/1rJqKSTT6wbiXGdVpvcgzLRxuRQr7NoKTNMyaAj0Mc0jQBiwvmYefEGnSZApOZeeL2cMvA6xjs0CXtHJ2zOUzi4/pfyBikdTZCxXlVOwjlXh36dFzBV/zO1vXsh5wjS2NKlIVd1sP1oF6/wI4hmZ+0pMDjQ4sqeI/WmJSB2KBKsb7np0bcJRNt+RG62Q4Zn6OUbuQImmxqfl8C7jkDelgIw7YceHBisa+TEbNEMAumgpgKBy/+nRu9c07Hd8NsHofY4dNzVycq1ShxzQwn9mOjsaDGBZEHw9B6YXKXZLFjdlHIYysVQA7SAbSm2XwsM5BOcEXFsW4W3/WSvGJVnHtnT0TBlAsgl4ZO/ulb0jDDzPWWCOThaxMg2Lx4LA5zM0Opib8BGHWSygdLUsfc+rQkYRf9HwXwAB2I4xndu6A2itTWGJmhoL4Aw3Pb/r8/NuFa8+jHrO/OnYpnGjgcP/1fs4I7W3ACZINPWO+nziDM51/2FKam8SS21t3Vd44uxVg64vnKcFCjkT8JE1eKjoJlD0YfPLKjOphPjIGowj0/BgxZdf7hQ8zI4DT4lozHMPKpSOmwkR9z5J4bwkL2pqf3pLJIfuElyVb7+7EdpmN416mvkuOpkt1v2B8MABoz/Hv7m+icqZ9/c2nCDwXCScEKuvZrWWBbEJaoUPbmyBveGmKRijbWKfdLjupAH0Kd8g16bMbrecmgQm0QoAA==) center/cover}
+img[data-photo="5f74b4d5-cb9b-41cd-bc95-80343a5c8ca4.webp"]{background:url(data:image/webp;base64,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) center/cover}
+img[data-photo="0b764823-157d-4239-9d8b-ac067f9ce072.webp"]{background:url(data:image/webp;base64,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) center/cover}
+.datebox{display:flex;gap:8px;color:#dddfe6;align-items:center;border-left:1px solid #393b44;padding-left:19px;font-size:.94rem;white-space:nowrap}
+.datebox svg{width:17px;color:var(--red)}
+.ticker.flash b{background:var(--solid);color:white;height:100%;padding:0 16px;border:0}
+.ticker.flash b svg{color:white}
+.sidehead{gap:12px}
+.sidehead h2{min-width:0;gap:9px}
+.sidehead h2 button{font-weight:600;font-size:1.23rem;color:#aaadba;position:relative;white-space:nowrap}
+.sidehead h2 button[aria-pressed=true]{color:white}
+.sidehead h2 button[aria-pressed=true]:after{content:'';position:absolute;bottom:-15px;left:0;right:0;background:var(--red);height:2px}
+.sidehead h2 button+button{margin-left:7px}
+#trends .tagline{font-size:.84rem}
+.since{white-space:nowrap;color:var(--dim)}
+#trends .thumb{position:relative}
+#filters{overflow:auto;scrollbar-width:none}
+#filters button{flex-shrink:0}
+#filters button[data-picked]:not(.on){color:#ff8893}
+#filters button[data-picked]{gap:5px}
+.footlinks{display:flex;gap:12px 28px;padding:18px 0;flex-wrap:wrap;border-top:1px solid var(--line)}
+#readingProgress{height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:left;position:absolute;bottom:0;left:0;display:none}
+dialog.reading{width:min(1100px,95vw);max-height:93dvh;scrollbar-color:#45464f #17181c;scrollbar-width:thin}
+.reading #readingProgress{display:block}
+.reading .dialogbar{padding:9px 26px;background:#17181b;z-index:3}
+.reading #dialogTitle{display:flex;align-items:center;gap:10px;font-size:1.11rem;color:#ff5965}
+.reading #dialogTitle:before,.related h2:before{content:"";display:block;width:4px;height:20px;border-radius:2px;background:var(--red)}
+.storylayout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start}
+.storylayout:has(article:only-child){display:block;max-width:750px;margin:auto}
+.reading #content{padding:24px 28px}
+#content .storylayout h1{font-size:clamp(1.7rem,2.55vw,2.28rem);line-height:1.3;text-wrap:pretty;margin:0 0 17px}
+#content #storyBody p{font-size:var(--type,1.16rem);line-height:1.82;color:#e1e3ea}
+#content #storyBody .standfirst{font-weight:500;color:#fff}
+#storyBody .detail{max-height:390px;aspect-ratio:1.79;border-radius:11px;background:#231c23;margin:18px 0 10px}
+.dateline,.byline,.storybar,.storybar a,.storybar button,.related h2{display:flex;align-items:center;gap:9px}
+.byline{color:#fff;flex-wrap:wrap}
+.byline img{width:24px;height:24px}
+.byline .meta{gap:6px;color:#c3c6ce}
+.dateline{font-size:.91rem;color:#b8bbc6;margin:8px 0 15px;flex-wrap:wrap;gap:3px 14px}
+.dateline span+span{padding-left:14px;border-left:1px solid #41424b}
+.storybar{border-top:1px solid #33353d;padding-top:14px;flex-wrap:wrap}
+.storybar a,.storybar button,.toolrow .washare,.toolrow .fbshare{height:36px;min-width:36px;justify-content:center;border-radius:50%;border:1px solid #43454c;font-size:1rem}
+.storybar a:hover,.storybar button:hover{background:#30323a}
+.storybar .mark{margin-right:auto;border-radius:28px;padding:0 13px;font-size:.9rem}
+.storybar .mark.marked{color:var(--red)}
+.washare{color:#57d998}
+.fbshare{color:#72a9ff}
+.related{position:sticky;top:81px;border-left:1px solid #353740;padding-left:22px}
+.related h2{font-size:1.35rem;border-bottom:1px solid #353740;padding-bottom:13px}
+#content .related .mini{gap:12px;padding:16px 0}
+.related .mini strong{font-size:1.02rem;-webkit-line-clamp:3}
+.related .thumb{width:31%;aspect-ratio:1.15}
+.related .tagline{font-size:.8rem}
+.related .copy{min-width:0}
+@media(max-width:1100px){.sidehead h2 button{font-size:1.09rem}.sidehead h2{gap:5px}.sidehead .more{font-size:.88rem}.sidehead h2 svg{width:19px}}
+@media(max-width:900px){.storylayout{grid-template-columns:minmax(0,1fr)}.related{position:static;border:0;padding:0}.related .thumb{aspect-ratio:1.5}.datebox{padding-left:10px;font-size:.84rem}}
+@media(max-width:800px){.sidehead h2 button{font-size:1.22rem}.sidehead h2 button[aria-pressed=true]:after{bottom:-12px}.sidehead h2{gap:10px}.datebox{display:none}nav.open .datebox{display:flex;border:0;border-top:1px solid #383a45;padding:12px 0}.ticker.flash b{padding:0 9px}}
+@media(max-width:600px){dialog.reading{max-width:100%;width:100vw;max-height:100dvh;height:100dvh;border:0;border-radius:0}.reading #content{padding:17px}.reading .dialogbar{padding:8px 17px}.storybar{gap:6px}.storybar .mark span{display:none}.storybar .mark{padding:0}.storybar button,.storybar a{min-width:34px;height:34px}.dateline span+span{padding:0;border:0}.footlinks{gap:12px 20px}.storylayout .tagline{flex-wrap:wrap}.sidehead h2{gap:6px}.sidehead h2 button{font-size:1.14rem}}
+@media(max-width:380px){.sidehead h2 svg{display:none}.sidehead h2 button{font-size:1.03rem}.sidehead .more{font-size:.84rem}.storybar{gap:4px}.storybar button,.storybar a{min-width:31px;height:31px}}
+
+</style>
+<meta property="og:type" content="website"><meta property="og:title" content="Newsora | খবর, চাকরি ও সাধারণ জ্ঞান">
+<meta property="og:description" content="চাকরির খবর ও আবেদন গাইড পড়ুন। আজকের ১০টি প্রশ্নে নিজের প্রস্তুতি যাচাই করুন।">
+<meta property="og:image" content="/assets/news-cover.webp"><meta property="og:locale" content="bn_BD">
+<script defer="" src="/config.js"></script><script defer="" src="/front.js"></script>
+</head><body>
+<header><div class="wrap header">
+<a href="#home" aria-label="Newsora হোম" class="brand"><img src="/assets/favicon.png" alt=""><img src="/assets/wordmark.png" alt="NEWSORA"></a>
+<nav id="nav"><a href="#home" class="active">হোম</a><a href="#news">সংবাদ</a><a href="#jobs">চাকরির খবর</a><a href="#guides">আবেদন গাইড</a><a href="#knowledge">সাধারণ জ্ঞান</a><a href="#video"><i data-icon="video"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="1.7" y="4" width="20.6" height="16" rx="4"></rect><path d="m10 9 5 3-5 3Z" fill="currentColor"></path></svg></i>ভিডিও</a></nav>
+<div class="actions">
+<button class="icon" data-action="search" aria-label="খুঁজুন" data-icon="search"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.75" cy="10.75" r="7.6"></circle><path d="m16.5 16.5 5 5"></path></svg></button>
+<button class="icon" id="saved" data-action="saved" aria-label="সংরক্ষিত লেখা" data-icon="bookmark"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button>
+<span class="divider"></span><a class="follow" href="https://www.facebook.com/profile.php?id=61596894391098" target="_blank" rel="noopener" aria-label="ফেসবুকে ফলো করুন"><i data-icon="fb"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1A11 11 0 0 0 10.3 22.87V15H7.5v-3.2h2.8V9.4c0-2.8 1.6-4.4 4.1-4.4 1.2 0 2.4.24 2.4.24v2.7h-1.53c-1.36 0-1.78.84-1.78 1.7v2.16h3.09L16.1 15h-2.61v7.9A11 11 0 0 0 12 1"></path></svg></i><span>ফলো করুন</span></a>
+<button id="menu" type="button" class="icon" aria-label="মেনু" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"></path></svg></button>
+</div></div></header>
+<div class="ribbon"><div class="wrap ticker"><b><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"></circle><path d="M7.9 7.8a6 6 0 0 0 0 8.4M16.1 7.8a6 6 0 0 1 0 8.4M5 5a10 10 0 0 0 0 14M19 5a10 10 0 0 1 0 14"></path></svg>সর্বশেষ</b><div id="tape"><div style="animation-duration: 72.24s;"><a href="/news/all-party-meeting-jamuna-over-25-parties">২৫টিরও বেশি দল নিয়ে যমুনায় সর্বদলীয় বৈঠক চলছে<small>Newsora · ১২:৩৮</small></a><a href="/news/n4d80af37-f108-4eb3-a61d-bad6dd198db4">৪,৮০০ আসনের ফ্রিল্যান্সিং প্রশিক্ষণে আবেদন পড়েছিল ১ লাখ ৩৫ হাজার, ফল ৩০ ডিসেম্বর<small>Newsora · ০৮:৫৪</small></a><a href="/news/nff8a7f1f-b453-47b8-b57b-4d0c4738a229">এপ্রিলের মধ্যে ৩৬ হাজার শূন্য প্রধান শিক্ষক পদে নিয়োগের পরিকল্পনা সরকারের<small>Newsora · ০৮:৫৩</small></a><a href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7">প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির<small>Newsora · ০৮:৫১</small></a><a aria-hidden="true" tabindex="-1" href="/news/all-party-meeting-jamuna-over-25-parties">২৫টিরও বেশি দল নিয়ে যমুনায় সর্বদলীয় বৈঠক চলছে<small>Newsora · ১২:৩৮</small></a><a aria-hidden="true" tabindex="-1" href="/news/n4d80af37-f108-4eb3-a61d-bad6dd198db4">৪,৮০০ আসনের ফ্রিল্যান্সিং প্রশিক্ষণে আবেদন পড়েছিল ১ লাখ ৩৫ হাজার, ফল ৩০ ডিসেম্বর<small>Newsora · ০৮:৫৪</small></a><a aria-hidden="true" tabindex="-1" href="/news/nff8a7f1f-b453-47b8-b57b-4d0c4738a229">এপ্রিলের মধ্যে ৩৬ হাজার শূন্য প্রধান শিক্ষক পদে নিয়োগের পরিকল্পনা সরকারের<small>Newsora · ০৮:৫৩</small></a><a aria-hidden="true" tabindex="-1" href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7">প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির<small>Newsora · ০৮:৫১</small></a></div></div><button class="icon" id="pause" data-icon="pause" aria-label="শিরোনাম থামান"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3" d="M8 5v14m8-14v14"></path></svg></button><div class="datebox"><i data-icon="calendar"></i><span id="today"></span></div></div></div>
+<main class="wrap" id="home">
+<p id="feedStatus" role="status" hidden=""></p>
+<section class="top"><div id="lead" aria-label="প্রধান খবর" aria-roledescription="স্লাইডার" tabindex="0"><a href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7" class="hero"><img class="cover n13b5ba4c-1914-45e5-8136-bae0dcf1afd7" alt="" data-photo="0b764823-157d-4239-9d8b-ac067f9ce072.webp" src="/assets/front/0b764823-157d-4239-9d8b-ac067f9ce072.webp" decoding="async" fetchpriority="high"><img class="stamp" src="/assets/newsora.png" alt="Newsora"><span class="tag">আন্তর্জাতিক</span><h1>প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির</h1><span class="meta"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M7 3v4m10-4v4M3 10h18"></path></svg>২৮ ডিসেম্বর, ২০২৬<em></em><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 6v6l3.5 2"></path></svg>১ মিনিটে পড়ুন</span></a><div class="controls"><div class="dots"><button data-slide="0" aria-label="প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির" class="on" aria-pressed="true"></button><button data-slide="1" aria-label="আজ থেকে প্রাথমিক বৃত্তি পরীক্ষা শুরু, ১,১৭১ কেন্দ্রে বসছে ৬ লাখ ৮৫ হাজার শিক্ষার্থী" class="" aria-pressed="false"></button><button data-slide="2" aria-label="আজ বেলা ১১টায় যমুনায় সর্বদলীয় বৈঠক ডেকেছেন প্রধানমন্ত্রী তারেক রহমান" class="" aria-pressed="false"></button><button data-slide="3" aria-label="চলতি অর্থবছরে এ পর্যন্ত রেমিট্যান্স এলো ১ হাজার ৬৪৩ কোটি ডলার, ২৬ দিনে ডিসেম্বরেই এলো ২৭৫ কোটি" class="" aria-pressed="false"></button><button data-slide="4" aria-label="আন্তঃব্যাংক লেনদেনে প্রথমবার ১২৫ টাকা ছাড়াল ডলার, গড় দর উঠল ১২৫ টাকা ৩৪ পয়সায়" class="" aria-pressed="false"></button></div><button class="icon" id="prev" aria-label="আগের খবর"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"></path></svg></button><button class="icon" id="next" aria-label="পরের খবর"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button></div></div>
+<aside><div class="sidehead"><h2><i data-icon="trend"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m2 18 7-7 4 4 9-10m-7 0h7v7"></path></svg></i><button data-rail="আলোচিত" aria-pressed="true">এখন আলোচিত</button><button data-rail="সর্বশেষ" aria-pressed="false">সর্বশেষ</button></h2><button class="more" id="seeRail" data-list="আলোচিত">সব দেখুন <i data-icon="right"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></i></button></div>
+<div id="trends"><a class="mini" href="/news/all-party-meeting-jamuna-over-25-parties"><span class="thumb"><img class="" alt="" data-photo="51642b54-48c8-4615-a6aa-7c9f109a33b2.webp" src="/assets/front/51642b54-48c8-4615-a6aa-7c9f109a33b2.webp" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">বাংলাদেশ</span><em></em>১ মিনিটে পড়ুন</span><strong>২৫টিরও বেশি দল নিয়ে যমুনায় সর্বদলীয় বৈঠক চলছে</strong></span></a><a class="mini" href="/news/n4d80af37-f108-4eb3-a61d-bad6dd198db4"><span class="thumb"><img class="" alt="" data-photo="30dd4770-46b7-4bb1-be2c-98695629fcd8.webp" src="/assets/front/30dd4770-46b7-4bb1-be2c-98695629fcd8.webp" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">প্রযুক্তি</span><em></em>১ মিনিটে পড়ুন</span><strong>৪,৮০০ আসনের ফ্রিল্যান্সিং প্রশিক্ষণে আবেদন পড়েছিল ১ লাখ ৩৫ হাজার, ফল ৩০ ডিসেম্বর</strong></span></a><a class="mini" href="/news/nff8a7f1f-b453-47b8-b57b-4d0c4738a229"><span class="thumb"><img class="" alt="" data-photo="5f74b4d5-cb9b-41cd-bc95-80343a5c8ca4.webp" src="/assets/front/5f74b4d5-cb9b-41cd-bc95-80343a5c8ca4.webp" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">শিক্ষা</span><em></em>১ মিনিটে পড়ুন</span><strong>এপ্রিলের মধ্যে ৩৬ হাজার শূন্য প্রধান শিক্ষক পদে নিয়োগের পরিকল্পনা সরকারের</strong></span></a><a class="mini" href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7"><span class="thumb"><img class="" alt="" data-photo="0b764823-157d-4239-9d8b-ac067f9ce072.webp" src="/assets/front/0b764823-157d-4239-9d8b-ac067f9ce072.webp" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">আন্তর্জাতিক</span><em></em>১ মিনিটে পড়ুন</span><strong>প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির</strong></span></a></div></aside></section>
+<section id="news"><div class="sectionhead"><h2>নির্বাচিত খবর</h2><div class="filters" id="filters" aria-label="খবরের বিভাগ"><button aria-pressed="true" class="on">সব</button><button aria-pressed="false" class="">বাংলাদেশ</button><button aria-pressed="false" class="">শিক্ষা</button><button aria-pressed="false" class="">প্রযুক্তি</button><button aria-pressed="false" class="">খেলা</button><button aria-pressed="false" class="">বিজ্ঞান</button><button aria-pressed="false" class="">আন্তর্জাতিক</button><button aria-pressed="false" class="">সাম্প্রতিক</button></div></div>
+<div class="cards" id="grid"><article class="card"><a aria-label="২৫টিরও বেশি দল নিয়ে যমুনায় সর্বদলীয় বৈঠক চলছে" class="visual" href="/news/all-party-meeting-jamuna-over-25-parties"><img class="" alt="" data-photo="51642b54-48c8-4615-a6aa-7c9f109a33b2.webp" src="/assets/front/51642b54-48c8-4615-a6aa-7c9f109a33b2.webp" decoding="async" loading="lazy"></a><button class="icon save" data-save="nb0d58ae2-079f-4022-bd74-72218b843ee3" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">বাংলাদেশ</span><em></em>১ মিনিটে পড়ুন</span><h3><a href="/news/all-party-meeting-jamuna-over-25-parties">২৫টিরও বেশি দল নিয়ে যমুনায় সর্বদলীয় বৈঠক চলছে</a></h3></article><article class="card"><a aria-label="৪,৮০০ আসনের ফ্রিল্যান্সিং প্রশিক্ষণে আবেদন পড়েছিল ১ লাখ ৩৫ হাজার, ফল ৩০ ডিসেম্বর" class="visual" href="/news/n4d80af37-f108-4eb3-a61d-bad6dd198db4"><img class="" alt="" data-photo="30dd4770-46b7-4bb1-be2c-98695629fcd8.webp" src="/assets/front/30dd4770-46b7-4bb1-be2c-98695629fcd8.webp" decoding="async" loading="lazy"></a><button class="icon save" data-save="n4d80af37-f108-4eb3-a61d-bad6dd198db4" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">প্রযুক্তি</span><em></em>১ মিনিটে পড়ুন</span><h3><a href="/news/n4d80af37-f108-4eb3-a61d-bad6dd198db4">৪,৮০০ আসনের ফ্রিল্যান্সিং প্রশিক্ষণে আবেদন পড়েছিল ১ লাখ ৩৫ হাজার, ফল ৩০ ডিসেম্বর</a></h3></article><article class="card"><a aria-label="এপ্রিলের মধ্যে ৩৬ হাজার শূন্য প্রধান শিক্ষক পদে নিয়োগের পরিকল্পনা সরকারের" class="visual" href="/news/nff8a7f1f-b453-47b8-b57b-4d0c4738a229"><img class="" alt="" data-photo="5f74b4d5-cb9b-41cd-bc95-80343a5c8ca4.webp" src="/assets/front/5f74b4d5-cb9b-41cd-bc95-80343a5c8ca4.webp" decoding="async" loading="lazy"></a><button class="icon save" data-save="nff8a7f1f-b453-47b8-b57b-4d0c4738a229" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">শিক্ষা</span><em></em>১ মিনিটে পড়ুন</span><h3><a href="/news/nff8a7f1f-b453-47b8-b57b-4d0c4738a229">এপ্রিলের মধ্যে ৩৬ হাজার শূন্য প্রধান শিক্ষক পদে নিয়োগের পরিকল্পনা সরকারের</a></h3></article><article class="card"><a aria-label="প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির" class="visual" href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7"><img class="" alt="" data-photo="0b764823-157d-4239-9d8b-ac067f9ce072.webp" src="/assets/front/0b764823-157d-4239-9d8b-ac067f9ce072.webp" decoding="async" loading="lazy"></a><button class="icon save" data-save="n13b5ba4c-1914-45e5-8136-bae0dcf1afd7" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">আন্তর্জাতিক</span><em></em>১ মিনিটে পড়ুন</span><h3><a href="/news/n13b5ba4c-1914-45e5-8136-bae0dcf1afd7">প্রথমবার শুধু নিজস্ব ক্ষেপণাস্ত্রে রাশিয়ায় হামলা চালাল ইউক্রেন, দাবি জেলেনস্কির</a></h3></article></div><button class="expand" id="expand">আরও দেখুন <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"></path></svg></button></section>
+<section id="jobs"><div class="sectionhead"><h2>চাকরির খবর</h2><button class="more" data-list="আবেদন গাইড">আবেদন গাইড <i data-icon="right"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></i></button></div><div class="cards" id="jobsGrid"><article class="card"><a aria-label="দুদকে ৪০ পদে নিয়োগ, আবেদনের শেষ সময় ১৪ জানুয়ারি" class="visual" href="/news/acc"><img class="" src="/assets/acc.webp" srcset="/assets/small/acc.webp 320w, /assets/small/wide-acc.webp 640w, /assets/acc.webp 1200w" sizes="(max-width:800px) 92vw, (max-width:1020px) 46vw, (max-width:1440px) 30vw, 410px" alt="" decoding="async" loading="lazy"></a><button class="icon save" data-save="acc" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">শেষ সময় ১৪ জানুয়ারি, ২০২৭</span></span><h3><a href="/news/acc">দুদকে ৪০ পদে নিয়োগ, আবেদনের শেষ সময় ১৪ জানুয়ারি</a></h3></article><article class="card"><a aria-label="ভূমি মন্ত্রণালয়ে ৩০২ সার্ভেয়ার নিয়োগের বিজ্ঞপ্তি" class="visual" href="/news/survey"><img class="" src="/assets/survey.webp" srcset="/assets/small/survey.webp 320w, /assets/small/wide-survey.webp 640w, /assets/survey.webp 1467w" sizes="(max-width:800px) 92vw, (max-width:1020px) 46vw, (max-width:1440px) 30vw, 410px" alt="" decoding="async" loading="lazy"></a><button class="icon save" data-save="survey" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">শেষ সময় ১১ জানুয়ারি, ২০২৭</span></span><h3><a href="/news/survey">ভূমি মন্ত্রণালয়ে ৩০২ সার্ভেয়ার নিয়োগের বিজ্ঞপ্তি</a></h3></article><article class="card"><a aria-label="প্রতিযোগিতা কমিশনে সহকারী পরিচালক পদে চাকরির সুযোগ" class="visual" href="/news/ccb"><img class="" src="/assets/ccb.webp" srcset="/assets/small/ccb.webp 320w, /assets/small/wide-ccb.webp 640w, /assets/ccb.webp 1000w" sizes="(max-width:800px) 92vw, (max-width:1020px) 46vw, (max-width:1440px) 30vw, 410px" alt="" decoding="async" loading="lazy"></a><button class="icon save" data-save="ccb" aria-label="সংরক্ষণ করুন" aria-pressed="false"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.6L5 21V4a1 1 0 0 1 1-1Z"></path></svg></button><span class="tagline"><span class="topic">শেষ সময় ৫ জানুয়ারি, ২০২৭</span></span><h3><a href="/news/ccb">প্রতিযোগিতা কমিশনে সহকারী পরিচালক পদে চাকরির সুযোগ</a></h3></article></div><button class="expand" id="moreJobs">আরও চাকরি দেখুন <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"></path></svg></button><details id="oldJobs" hidden=""><summary>মেয়াদ শেষ হওয়া বিজ্ঞপ্তি</summary><div class="cards" id="expiredGrid"></div></details></section>
+<section id="guides"><div class="sectionhead"><h2>আবেদন গাইড</h2></div><div id="guideGrid"><a class="mini" href="/news/form"><span class="thumb"><img class="" src="/assets/form.webp" srcset="/assets/small/form.webp 320w, /assets/small/wide-form.webp 640w, /assets/form.webp 1408w" sizes="(max-width:520px) 30vw, 150px" alt="" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">আবেদন গাইড</span><em></em>১ মিনিটে পড়ুন</span><strong>দুদকের চাকরির ফরমে ছবি ও স্বাক্ষর আপলোডের নিয়ম</strong></span></a><a class="mini" href="/news/apply"><span class="thumb"><img class="" src="/assets/apply.webp" srcset="/assets/small/apply.webp 320w, /assets/small/wide-apply.webp 640w, /assets/apply.webp 1480w" sizes="(max-width:520px) 30vw, 150px" alt="" decoding="async" loading="lazy"></span><span class="copy"><span class="tagline"><span class="topic">আবেদন গাইড</span><em></em>১ মিনিটে পড়ুন</span><strong>অনলাইনে আবেদন শেষে ইউজার আইডি পেলে কী করবেন?</strong></span></a></div></section>
+<section id="knowledge"><div class="sectionhead"><h2>চাকরির প্রস্তুতি</h2><a class="more" href="#lessons">সব বিষয় দেখুন</a></div><div class="learn"><div id="quiz"><div class="qtop"><span class="topic">দৈনিক কুইজ · ২৮ ডিসেম্বর</span><span>১ / ১০</span></div><progress value="0" max="10" aria-label="উত্তর দিয়েছেন"></progress><small>বাংলাদেশ</small><h3 tabindex="-1">সুন্দরবন কোন শ্রেণির বন?</h3><div class="options"><button class="">শুষ্ক কাঁটাবন</button><button class="">ম্যানগ্রোভ</button><button class="">সরলবর্গীয়</button><button class="">আল্পাইন</button></div><div class="quiz-actions" aria-live="polite">একটি উত্তর বেছে নিন।</div></div><div id="reading"><h3>আজকের পড়া</h3><button class="lesson" data-lesson="16"><small>আজকের অনুশীলন</small><strong>র‍্যাম আর এসএসডির কাজ আলাদা কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="0"><small>বাংলাদেশ</small><strong>ঢাকা বিশ্ববিদ্যালয়ের যাত্রা কবে, কীভাবে শুরু হয়েছিল?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="2"><small>বাংলাদেশ</small><strong>গঙ্গা, যমুনা ও পদ্মার মিলনস্থল কীভাবে মনে রাখবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button></div></div><div id="lessons"><div class="sectionhead"><h2>বিষয়ভিত্তিক পড়াশোনা</h2><div class="filters" id="subjects"><button data-subject="-1" class="on" aria-pressed="true">সব</button><button data-subject="0" class="" aria-pressed="false">বাংলাদেশ</button><button data-subject="1" class="" aria-pressed="false">আন্তর্জাতিক</button><button data-subject="2" class="" aria-pressed="false">বাংলা</button><button data-subject="3" class="" aria-pressed="false">বিজ্ঞান ও প্রযুক্তি</button><button data-subject="4" class="" aria-pressed="false">গণিত ও যুক্তি</button><button data-subject="5" class="" aria-pressed="false">ইংরেজি</button></div></div><div id="lessonList"><button class="lesson" data-lesson="0"><small>বাংলাদেশ</small><strong>ঢাকা বিশ্ববিদ্যালয়ের যাত্রা কবে, কীভাবে শুরু হয়েছিল?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="1"><small>বাংলাদেশ</small><strong>একুশে ফেব্রুয়ারি ও আন্তর্জাতিক মাতৃভাষা দিবসের সম্পর্ক কী?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="2"><small>বাংলাদেশ</small><strong>গঙ্গা, যমুনা ও পদ্মার মিলনস্থল কীভাবে মনে রাখবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="3"><small>বাংলাদেশ</small><strong>জাতীয় সংসদ ভবনের স্থপতি ও নকশার বৈশিষ্ট্য কী?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="4"><small>বাংলাদেশ</small><strong>সুন্দরবনকে ম্যানগ্রোভ বন বলা হয় কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="5"><small>বাংলাদেশ</small><strong>বাংলাদেশের জাতীয় ফল ও জাতীয় খেলা কোনটি?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="6"><small>আন্তর্জাতিক</small><strong>জাতিসংঘের প্রধান অঙ্গগুলো কী কাজ করে?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="7"><small>আন্তর্জাতিক</small><strong>নিরাপত্তা পরিষদের স্থায়ী ও নির্বাচিত সদস্যদের পার্থক্য কী?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="8"><small>আন্তর্জাতিক</small><strong>আন্তর্জাতিক বিচার আদালতে কারা মামলা করে?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="9"><small>আন্তর্জাতিক</small><strong>সার্কের সনদ কোথায় স্বাক্ষরিত হয়?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="10"><small>বাংলা</small><strong>ব্যাসবাক্য দিয়ে সমাস কীভাবে চিনবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="11"><small>বাংলা</small><strong>কারক নির্ণয়ে শুধু বিভক্তি দেখলে ভুল হয় কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="12"><small>বাংলা</small><strong>এক কথায় প্রকাশে কাছাকাছি শব্দ আলাদা করবেন কীভাবে?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="13"><small>বাংলা</small><strong>বাগধারার অর্থ কীভাবে প্রসঙ্গ থেকে ধরবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="14"><small>বিজ্ঞান ও প্রযুক্তি</small><strong>সূর্যের সবচেয়ে কাছের গ্রহ কি সবচেয়ে উত্তপ্ত?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="15"><small>বিজ্ঞান ও প্রযুক্তি</small><strong>গ্রহের আকার আর সূর্য থেকে অবস্থানের পার্থক্য কী?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="16"><small>বিজ্ঞান ও প্রযুক্তি</small><strong>র‍্যাম আর এসএসডির কাজ আলাদা কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="17"><small>বিজ্ঞান ও প্রযুক্তি</small><strong>আর্টেমিস–২ অভিযানে রকেট ও মহাকাশযানের কাজ কী ছিল?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="18"><small>গণিত ও যুক্তি</small><strong>শতকরা বৃদ্ধি আর হ্রাস সমান হলেও আগের মান ফেরে না কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="19"><small>গণিত ও যুক্তি</small><strong>অনুপাতের অঙ্কে মোট আর পার্থক্য আলাদা করবেন কীভাবে?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="20"><small>গণিত ও যুক্তি</small><strong>গড় থেকে বাদ পড়া সংখ্যাটি কীভাবে বের করবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="21"><small>গণিত ও যুক্তি</small><strong>একসঙ্গে কাজ করার সময় বের করতে হার যোগ করতে হয় কেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="22"><small>গণিত ও যুক্তি</small><strong>সারি ও অবস্থানের অঙ্কে কখন এক বিয়োগ করবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="23"><small>গণিত ও যুক্তি</small><strong>যুক্তিতে কোন সিদ্ধান্তটি নিশ্চিতভাবে বলা যায়?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button><button class="lesson" data-lesson="24"><small>ইংরেজি</small><strong>ইংরেজি বাক্যে subject দেখে verb কীভাবে বাছবেন?</strong><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></button></div><button class="expand" id="allLessons">কম দেখুন</button></div></section>
+<section id="video"><div class="sectionhead"><h2>ভিডিও ও রিলস</h2><a class="more" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=61596894391098&amp;sk=reels_tab">ফেসবুকে সব দেখুন <i data-icon="right"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"></path></svg></i></a></div>
+<div id="reels"><a class="reel" target="_blank" rel="noopener" aria-label="ফেসবুকে দেখুন — বাংলাদেশের পদক" href="https://www.facebook.com/reel/1110080855381920/"><img src="/assets/reel0.webp" loading="lazy" alt=""><i><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 20 12 6 20Z" fill="currentColor"></path></svg></i></a><a class="reel" target="_blank" rel="noopener" aria-label="ফেসবুকে দেখুন — বিআইডব্লিউটিএ আবেদন প্রক্রিয়া" href="https://www.facebook.com/reel/1218397274089645/"><img src="/assets/reel1.webp" loading="lazy" alt=""><i><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 20 12 6 20Z" fill="currentColor"></path></svg></i></a><a class="reel" target="_blank" rel="noopener" aria-label="ফেসবুকে দেখুন — নোবেল পুরস্কার" href="https://www.facebook.com/reel/1855293708845247/"><img src="/assets/reel2.webp" loading="lazy" alt=""><i><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 20 12 6 20Z" fill="currentColor"></path></svg></i></a><a class="reel" target="_blank" rel="noopener" aria-label="ফেসবুকে দেখুন — প্রণালী ও খাল" href="https://www.facebook.com/reel/1155885060760787/"><img src="/assets/reel3.webp" loading="lazy" alt=""><i><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 20 12 6 20Z" fill="currentColor"></path></svg></i></a><a class="reel" target="_blank" rel="noopener" aria-label="ফেসবুকে দেখুন — পতাকা, প্রতীক আর ভাস্কর্য" href="https://www.facebook.com/reel/1741770914169575/"><img src="/assets/reel4.webp" loading="lazy" alt=""><i><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4 20 12 6 20Z" fill="currentColor"></path></svg></i></a></div></section></main>
+<footer><div class="wrap"><div class="footmain"><a class="brand" href="#home"><img src="/assets/favicon.png" alt=""><img src="/assets/wordmark.png" alt="NEWSORA"></a><a href="mailto:newsora.contact@gmail.com">newsora.contact@gmail.com</a><a class="more" href="https://www.facebook.com/profile.php?id=61596894391098" target="_blank" rel="noopener"><i data-icon="fb"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 1A11 11 0 0 0 10.3 22.87V15H7.5v-3.2h2.8V9.4c0-2.8 1.6-4.4 4.1-4.4 1.2 0 2.4.24 2.4.24v2.7h-1.53c-1.36 0-1.78.84-1.78 1.7v2.16h3.09L16.1 15h-2.61v7.9A11 11 0 0 0 12 1"></path></svg></i>ফেসবুকে নিউজোরা</a></div>
+<div class="footlinks"><a href="/info/about">আমাদের সম্পর্কে</a><a href="/info/contact">যোগাযোগ</a><a href="/info/editorial">সম্পাদকীয় নীতি</a><a href="/info/corrections">ভুল সংশোধন</a><a href="/info/privacy">গোপনীয়তা</a><a href="/info/ads">বিজ্ঞাপন</a><a href="/info/submit">সংবাদ পাঠান</a></div><div class="footmain"><span>© Newsora</span><a href="/admin.html">অ্যাডমিন</a><a href="#home">উপরে ফিরুন <i data-icon="up"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 15 7-7 7 7"></path></svg></i></a></div></div></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialogbar"><span id="readingProgress"></span><button id="back" class="icon" aria-label="আগের তালিকা" data-icon="left"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"></path></svg></button><b id="dialogTitle"></b><button id="close" class="icon" data-icon="close" aria-label="বন্ধ করুন"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"></path></svg></button></div><div id="content"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
